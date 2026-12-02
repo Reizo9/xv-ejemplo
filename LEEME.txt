@@ -17,8 +17,8 @@ Contenido de la carpeta:
                     que foto-3.jpg porque solo se generaron 4 fotos)
   img/og-invitacion.jpg  Foto generada (retrato, misma que foto-3.jpg)
                     para la vista previa al compartir el link
-  img/mapa-misa.jpg   Mapa de ejemplo (Parroquia Virgen de Guadalupe)
-  img/mapa-salon.jpg  Mapa de ejemplo (Salón Campestre Loreto)
+  img/mapa-misa.jpg   Mapa ilustrativo genérico (sin lugar real)
+  img/mapa-salon.jpg  Mapa ilustrativo genérico (sin lugar real)
   audio/cancion.mp3 Canción del proyecto original (suena en bucle
                     al abrir, igual que en la invitación real)
 
@@ -53,9 +53,10 @@ CÓMO EDITAR
     mensaje "Hola, vi la invitación de ejemplo y quiero informes
     para mis XV años." (NO es confirmación de asistencia: el
     evento no existe).
-  - Mapas: son imágenes fijas (img/mapa-misa.jpg y img/mapa-salon.jpg)
-    hechas con teselas de OpenStreetMap y pin rojo centrado.
-    El enlace "Abrir en Google Maps" sigue abriendo Google Maps.
+  - Mapas: son ilustraciones genéricas (img/mapa-misa.jpg
+    y img/mapa-salon.jpg), sin lugar real, con pin dorado.
+    El enlace "Abrir en Google Maps" abre una búsqueda
+    del lugar ficticio.
   - Música: reemplaza audio/cancion.mp3 por otra canción en MP3
     con el mismo nombre. No cambies el nombre del archivo.
   - Fotos: reemplaza los archivos img/foto-1.jpg a foto-5.jpg
@@ -65,24 +66,24 @@ DATOS INCLUIDOS (TODOS FICTICIOS)
   Quinceañera: Valeria Fernanda Torres López
   Padres: Jorge Torres Ramírez y Carmen López Mendoza
   Padrinos: Lucía Morales Vega y Andrés Rivera Soto
-  Misa: Parroquia Virgen de Guadalupe Modelo de Evangelización,
-        Calle Tingüindín 310B, Loma Dorada, 45402 Tonalá, Jal.
-        (lugar de ejemplo, se queda como en la original)
-  Salón: Salón Campestre Loreto (Terraza / Salón Villa Loreto),
-         Av. Patria Ote. 213, 20 de Noviembre Secc. Buenavista 1,
-         45404 Tonalá, Jal. (frente al Parque Solidaridad)
-         (lugar de ejemplo, se queda como en la original)
+  Misa: Parroquia San Rafael Arcángel,
+        Calle de los Fresnos 128, Col. Jardines del Sol,
+        Zapopan, Jal. (lugar ficticio)
+  Salón: Salón Jardín Las Palmas (Jardín · Terraza),
+         Av. del Bosque 540, Col. Jardines del Sol,
+         Zapopan, Jal. (lugar ficticio)
   Informes: WhatsApp 33 3308 7900 (ventas de Reizo)
   Mesa de regalos: sí — "Tu presencia es el mejor regalo 😄 / Si gustas
   llevarme algo, estaremos dando un sobrecito para tu obsequio 😂"
 
 VISTA PREVIA AL COMPARTIR EL LINK (WhatsApp/Facebook)
-  El <head> lleva meta tags Open Graph: título "Te invito a mis XV años",
-  descripción con fecha y lugares, y foto img/og-invitacion.jpg con
-  ruta RELATIVA (sin URL absoluta: este demo no tiene dirección
-  publicada). Para publicar con vista previa, súbelo a un sitio
-  público y pon la URL absoluta en og:url, og:image y twitter:image.
+  El <head> lleva meta tags Open Graph con URL absoluta:
+  título "Te invito a mis XV años", descripción con fecha
+  y lugares ficticios, y foto img/og-invitacion.jpg.
+  Sitio publicado en GitHub Pages:
+  https://reizo9.github.io/xv-ejemplo/
+  (repo público Reizo9/xv-ejemplo, rama main).
   La vista previa solo se genera si el sitio es público (sin contraseña).
 
-NO PUBLICADA: este demo solo existe como archivos locales.
-No se subió a GitHub, Netlify, tiiny ni ningún otro sitio.
+PUBLICADA: este demo está en vivo en GitHub Pages.
+Repo: https://github.com/Reizo9/xv-ejemplo
